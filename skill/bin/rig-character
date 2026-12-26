@@ -1,0 +1,44 @@
+#!/bin/sh
+# Cross-platform launcher for the embedded rig-character binary (macOS / Linux).
+# Resolution order: RIG_CHARACTER env -> prebuilt platform binary -> local cargo build.
+set -e
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+ROOT=$(CDPATH= cd -- "$DIR/../.." && pwd)
+
+if [ -n "$RIG_CHARACTER" ] && [ -x "$RIG_CHARACTER" ]; then
+  exec "$RIG_CHARACTER" "$@"
+fi
+
+OS=$(uname -s)
+ARCH=$(uname -m)
+case "$OS" in
+  Linux)  PLAT=linux ;;
+  Darwin) PLAT=macos ;;
+  *)      PLAT=$(printf '%s' "$OS" | tr '[:upper:]' '[:lower:]') ;;
+esac
+case "$ARCH" in
+  x86_64|amd64) ARCH=x86_64 ;;
+  arm64|aarch64) ARCH=aarch64 ;;
+esac
+
+CANDIDATE="$DIR/rig-character-${PLAT}-${ARCH}"
+if [ -f "$CANDIDATE" ] && [ -x "$CANDIDATE" ]; then
+  exec "$CANDIDATE" "$@"
+fi
+
+LOCAL="$ROOT/rigcli/target/release/rig-character"
+if [ -f "$LOCAL" ] && [ -x "$LOCAL" ]; then
+  exec "$LOCAL" "$@"
+fi
+
+if command -v cargo >/dev/null 2>&1; then
+  echo "Building rig-character from $ROOT/rigcli ..." >&2
+  (cd "$ROOT/rigcli" && cargo build --release) >&2
+  if [ -x "$LOCAL" ]; then
+    exec "$LOCAL" "$@"
+  fi
+fi
+
+echo "error: no rig-character binary for ${PLAT}-${ARCH} in $DIR, and cargo build failed" >&2
+echo "Copy a native build to $CANDIDATE or run: cd rigcli && cargo build --release" >&2
+exit 1

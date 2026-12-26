@@ -1,0 +1,551 @@
+{
+ "name": "quadruped_33",
+ "description": "33-joint quadruped (dog/wolf/fox) skeleton calibrated on the Quaternius Fox rest pose: spine-neck-head, 4-bone front legs with scapula + paw + toe, 4-bone hind legs, 4 tail bones, 2 ear bones per side",
+ "kind": "quadruped",
+ "root": "Hips",
+ "joint_count": 33,
+ "default_rois": [
+  "paws",
+  "head"
+ ],
+ "length_gate": [
+  0.25,
+  0.02,
+  3.5,
+  0.05
+ ],
+ "symmetry_pairs": [
+  [
+   "FrontShoulder.L",
+   "FrontShoulder.R"
+  ],
+  [
+   "FrontUpperArm.L",
+   "FrontUpperArm.R"
+  ],
+  [
+   "FrontLowerArm.L",
+   "FrontLowerArm.R"
+  ],
+  [
+   "FrontPaw.L",
+   "FrontPaw.R"
+  ],
+  [
+   "FrontToe.L",
+   "FrontToe.R"
+  ],
+  [
+   "HindUpperLeg.L",
+   "HindUpperLeg.R"
+  ],
+  [
+   "HindLowerLeg.L",
+   "HindLowerLeg.R"
+  ],
+  [
+   "HindFoot.L",
+   "HindFoot.R"
+  ],
+  [
+   "HindToe.L",
+   "HindToe.R"
+  ],
+  [
+   "Ear1.L",
+   "Ear1.R"
+  ],
+  [
+   "Ear2.L",
+   "Ear2.R"
+  ]
+ ],
+ "joints": [
+  {
+   "name": "Hips",
+   "parent": null,
+   "children": [
+    "Spine",
+    "Tail1",
+    "HindUpperLeg.L",
+    "HindUpperLeg.R"
+   ],
+   "chain": "center",
+   "group": "torso",
+   "length_ratio": 0.19352,
+   "reference_position": [
+    0.0,
+    1.459231,
+    -0.407239
+   ]
+  },
+  {
+   "name": "Spine",
+   "parent": "Hips",
+   "children": [
+    "Spine1"
+   ],
+   "chain": "center",
+   "group": "torso",
+   "length_ratio": 0.144887,
+   "reference_position": [
+    0.0,
+    1.387085,
+    -0.026982
+   ]
+  },
+  {
+   "name": "Spine1",
+   "parent": "Spine",
+   "children": [
+    "Chest"
+   ],
+   "chain": "center",
+   "group": "torso",
+   "length_ratio": 0.217277,
+   "reference_position": [
+    0.0,
+    1.373417,
+    0.262469
+   ]
+  },
+  {
+   "name": "Chest",
+   "parent": "Spine1",
+   "children": [
+    "Neck",
+    "FrontShoulder.L",
+    "FrontShoulder.R"
+   ],
+   "chain": "center",
+   "group": "torso",
+   "length_ratio": 0.109511,
+   "reference_position": [
+    0.0,
+    1.347742,
+    0.696264
+   ]
+  },
+  {
+   "name": "Neck",
+   "parent": "Chest",
+   "children": [
+    "Head"
+   ],
+   "chain": "center",
+   "group": "head",
+   "length_ratio": 0.337179,
+   "reference_position": [
+    0.0,
+    1.381145,
+    0.912724
+   ]
+  },
+  {
+   "name": "Head",
+   "parent": "Neck",
+   "children": [
+    "HeadTop_End",
+    "Ear1.L",
+    "Ear1.R"
+   ],
+   "chain": "center",
+   "group": "head",
+   "length_ratio": 0.191771,
+   "reference_position": [
+    0.0,
+    1.578365,
+    1.557599
+   ]
+  },
+  {
+   "name": "HeadTop_End",
+   "parent": "Head",
+   "children": [],
+   "chain": "center",
+   "group": "head",
+   "length_ratio": 0.0,
+   "reference_position": [
+    0.0,
+    1.482655,
+    1.929006
+   ]
+  },
+  {
+   "name": "FrontShoulder.L",
+   "parent": "Chest",
+   "children": [
+    "FrontUpperArm.L"
+   ],
+   "chain": "front_leg_l",
+   "group": "leg_front",
+   "length_ratio": 0.03882,
+   "reference_position": [
+    0.165715,
+    1.066677,
+    0.770534
+   ]
+  },
+  {
+   "name": "FrontUpperArm.L",
+   "parent": "FrontShoulder.L",
+   "children": [
+    "FrontLowerArm.L"
+   ],
+   "chain": "front_leg_l",
+   "group": "leg_front",
+   "length_ratio": 0.13106,
+   "reference_position": [
+    0.242705,
+    1.07671,
+    0.770464
+   ]
+  },
+  {
+   "name": "FrontLowerArm.L",
+   "parent": "FrontUpperArm.L",
+   "children": [
+    "FrontPaw.L"
+   ],
+   "chain": "front_leg_l",
+   "group": "leg_front",
+   "length_ratio": 0.196063,
+   "reference_position": [
+    0.246726,
+    0.82317,
+    0.70407
+   ]
+  },
+  {
+   "name": "FrontPaw.L",
+   "parent": "FrontLowerArm.L",
+   "children": [
+    "FrontToe.L"
+   ],
+   "chain": "front_leg_l",
+   "group": "paw",
+   "length_ratio": 0.108173,
+   "reference_position": [
+    0.244393,
+    0.439847,
+    0.786661
+   ]
+  },
+  {
+   "name": "FrontToe.L",
+   "parent": "FrontPaw.L",
+   "children": [],
+   "chain": "front_leg_l",
+   "group": "paw",
+   "length_ratio": 0.0,
+   "reference_position": [
+    0.243106,
+    0.228358,
+    0.832228
+   ]
+  },
+  {
+   "name": "FrontShoulder.R",
+   "parent": "Chest",
+   "children": [
+    "FrontUpperArm.R"
+   ],
+   "chain": "front_leg_r",
+   "group": "leg_front",
+   "length_ratio": 0.03882,
+   "reference_position": [
+    -0.165715,
+    1.066677,
+    0.770534
+   ]
+  },
+  {
+   "name": "FrontUpperArm.R",
+   "parent": "FrontShoulder.R",
+   "children": [
+    "FrontLowerArm.R"
+   ],
+   "chain": "front_leg_r",
+   "group": "leg_front",
+   "length_ratio": 0.13106,
+   "reference_position": [
+    -0.242705,
+    1.07671,
+    0.770464
+   ]
+  },
+  {
+   "name": "FrontLowerArm.R",
+   "parent": "FrontUpperArm.R",
+   "children": [
+    "FrontPaw.R"
+   ],
+   "chain": "front_leg_r",
+   "group": "leg_front",
+   "length_ratio": 0.196063,
+   "reference_position": [
+    -0.246726,
+    0.82317,
+    0.70407
+   ]
+  },
+  {
+   "name": "FrontPaw.R",
+   "parent": "FrontLowerArm.R",
+   "children": [
+    "FrontToe.R"
+   ],
+   "chain": "front_leg_r",
+   "group": "paw",
+   "length_ratio": 0.108173,
+   "reference_position": [
+    -0.244393,
+    0.439847,
+    0.786661
+   ]
+  },
+  {
+   "name": "FrontToe.R",
+   "parent": "FrontPaw.R",
+   "children": [],
+   "chain": "front_leg_r",
+   "group": "paw",
+   "length_ratio": 0.0,
+   "reference_position": [
+    -0.243106,
+    0.228358,
+    0.832228
+   ]
+  },
+  {
+   "name": "HindUpperLeg.L",
+   "parent": "Hips",
+   "children": [
+    "HindLowerLeg.L"
+   ],
+   "chain": "hind_leg_l",
+   "group": "leg_hind",
+   "length_ratio": 0.182261,
+   "reference_position": [
+    0.253614,
+    1.294368,
+    -0.381924
+   ]
+  },
+  {
+   "name": "HindLowerLeg.L",
+   "parent": "HindUpperLeg.L",
+   "children": [
+    "HindFoot.L"
+   ],
+   "chain": "hind_leg_l",
+   "group": "leg_hind",
+   "length_ratio": 0.378204,
+   "reference_position": [
+    0.250255,
+    0.978578,
+    -0.199876
+   ]
+  },
+  {
+   "name": "HindFoot.L",
+   "parent": "HindLowerLeg.L",
+   "children": [
+    "HindToe.L"
+   ],
+   "chain": "hind_leg_l",
+   "group": "paw",
+   "length_ratio": 0.174003,
+   "reference_position": [
+    0.258662,
+    0.606866,
+    -0.858596
+   ]
+  },
+  {
+   "name": "HindToe.L",
+   "parent": "HindFoot.L",
+   "children": [],
+   "chain": "hind_leg_l",
+   "group": "paw",
+   "length_ratio": 0.0,
+   "reference_position": [
+    0.255057,
+    0.280001,
+    -0.739205
+   ]
+  },
+  {
+   "name": "HindUpperLeg.R",
+   "parent": "Hips",
+   "children": [
+    "HindLowerLeg.R"
+   ],
+   "chain": "hind_leg_r",
+   "group": "leg_hind",
+   "length_ratio": 0.182261,
+   "reference_position": [
+    -0.253614,
+    1.294368,
+    -0.381924
+   ]
+  },
+  {
+   "name": "HindLowerLeg.R",
+   "parent": "HindUpperLeg.R",
+   "children": [
+    "HindFoot.R"
+   ],
+   "chain": "hind_leg_r",
+   "group": "leg_hind",
+   "length_ratio": 0.378204,
+   "reference_position": [
+    -0.250255,
+    0.978578,
+    -0.199876
+   ]
+  },
+  {
+   "name": "HindFoot.R",
+   "parent": "HindLowerLeg.R",
+   "children": [
+    "HindToe.R"
+   ],
+   "chain": "hind_leg_r",
+   "group": "paw",
+   "length_ratio": 0.174003,
+   "reference_position": [
+    -0.258662,
+    0.606866,
+    -0.858596
+   ]
+  },
+  {
+   "name": "HindToe.R",
+   "parent": "HindFoot.R",
+   "children": [],
+   "chain": "hind_leg_r",
+   "group": "paw",
+   "length_ratio": 0.0,
+   "reference_position": [
+    -0.255057,
+    0.280001,
+    -0.739205
+   ]
+  },
+  {
+   "name": "Tail1",
+   "parent": "Hips",
+   "children": [
+    "Tail2"
+   ],
+   "chain": "tail",
+   "group": "tail",
+   "length_ratio": 0.137248,
+   "reference_position": [
+    0.0,
+    1.430417,
+    -0.590062
+   ]
+  },
+  {
+   "name": "Tail2",
+   "parent": "Tail1",
+   "children": [
+    "Tail3"
+   ],
+   "chain": "tail",
+   "group": "tail",
+   "length_ratio": 0.291547,
+   "reference_position": [
+    0.0,
+    1.380346,
+    -0.859952
+   ]
+  },
+  {
+   "name": "Tail3",
+   "parent": "Tail2",
+   "children": [
+    "Tail4"
+   ],
+   "chain": "tail",
+   "group": "tail",
+   "length_ratio": 0.239605,
+   "reference_position": [
+    0.0,
+    0.999934,
+    -1.301863
+   ]
+  },
+  {
+   "name": "Tail4",
+   "parent": "Tail3",
+   "children": [],
+   "chain": "tail",
+   "group": "tail",
+   "length_ratio": 0.0,
+   "reference_position": [
+    0.0,
+    0.828844,
+    -1.74949
+   ]
+  },
+  {
+   "name": "Ear1.L",
+   "parent": "Head",
+   "children": [
+    "Ear2.L"
+   ],
+   "chain": "ear_l",
+   "group": "ear",
+   "length_ratio": 0.101099,
+   "reference_position": [
+    0.12499,
+    1.65879,
+    1.536735
+   ]
+  },
+  {
+   "name": "Ear2.L",
+   "parent": "Ear1.L",
+   "children": [],
+   "chain": "ear_l",
+   "group": "ear",
+   "length_ratio": 0.0,
+   "reference_position": [
+    0.237229,
+    1.813037,
+    1.603772
+   ]
+  },
+  {
+   "name": "Ear1.R",
+   "parent": "Head",
+   "children": [
+    "Ear2.R"
+   ],
+   "chain": "ear_r",
+   "group": "ear",
+   "length_ratio": 0.101099,
+   "reference_position": [
+    -0.12499,
+    1.65879,
+    1.536735
+   ]
+  },
+  {
+   "name": "Ear2.R",
+   "parent": "Ear1.R",
+   "children": [],
+   "chain": "ear_r",
+   "group": "ear",
+   "length_ratio": 0.0,
+   "reference_position": [
+    -0.237229,
+    1.813037,
+    1.603772
+   ]
+  }
+ ]
+}

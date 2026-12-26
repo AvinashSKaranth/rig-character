@@ -1,0 +1,1228 @@
+{
+  "name": "suit_74",
+  "description": "Male character in suit skeleton (74 joints, Mixamo-like with neck2 + forearm twist bones; neutral prior = Mixamo_69 proportional T-pose)",
+  "root": "_rootJoint",
+  "joint_count": 74,
+  "symmetry_pairs": [
+    [
+      "LeftEye_09",
+      "RightEye_010"
+    ],
+    [
+      "LeftShoulder_012",
+      "RightShoulder_038"
+    ],
+    [
+      "LeftArm_013",
+      "RightArm_039"
+    ],
+    [
+      "LeftForeArm_014",
+      "RightForeArm_040"
+    ],
+    [
+      "LeftForeArm1_015",
+      "RightForeArm1_041"
+    ],
+    [
+      "LeftForeArm2_016",
+      "RightForeArm2_042"
+    ],
+    [
+      "LeftHand_017",
+      "RightHand_043"
+    ],
+    [
+      "LeftHandThumb1_018",
+      "RightHandThumb1_044"
+    ],
+    [
+      "LeftHandThumb2_019",
+      "RightHandThumb2_045"
+    ],
+    [
+      "LeftHandThumb3_020",
+      "RightHandThumb3_046"
+    ],
+    [
+      "LeftHandThumb4_021",
+      "RightHandThumb4_047"
+    ],
+    [
+      "LeftHandIndex1_022",
+      "RightHandIndex1_048"
+    ],
+    [
+      "LeftHandIndex2_023",
+      "RightHandIndex2_049"
+    ],
+    [
+      "LeftHandIndex3_024",
+      "RightHandIndex3_050"
+    ],
+    [
+      "LeftHandIndex4_025",
+      "RightHandIndex4_051"
+    ],
+    [
+      "LeftHandMiddle1_026",
+      "RightHandMiddle1_052"
+    ],
+    [
+      "LeftHandMiddle2_027",
+      "RightHandMiddle2_00"
+    ],
+    [
+      "LeftHandMiddle3_028",
+      "RightHandMiddle3_053"
+    ],
+    [
+      "LeftHandMiddle4_029",
+      "RightHandMiddle4_054"
+    ],
+    [
+      "LeftHandRing1_030",
+      "RightHandRing1_055"
+    ],
+    [
+      "LeftHandRing2_031",
+      "RightHandRing2_056"
+    ],
+    [
+      "LeftHandRing3_032",
+      "RightHandRing3_057"
+    ],
+    [
+      "LeftHandRing4_033",
+      "RightHandRing4_058"
+    ],
+    [
+      "LeftHandPinky1_034",
+      "RightHandPinky1_059"
+    ],
+    [
+      "LeftHandPinky2_035",
+      "RightHandPinky2_060"
+    ],
+    [
+      "LeftHandPinky3_036",
+      "RightHandPinky3_061"
+    ],
+    [
+      "LeftHandPinky4_037",
+      "RightHandPinky4_062"
+    ],
+    [
+      "LeftUpLeg_063",
+      "RightUpLeg_068"
+    ],
+    [
+      "LeftLeg_064",
+      "RightLeg_069"
+    ],
+    [
+      "LeftFoot_065",
+      "RightFoot_070"
+    ],
+    [
+      "LeftToeBase_066",
+      "RightToeBase_071"
+    ],
+    [
+      "LeftToe_End_067",
+      "RightToe_End_072"
+    ]
+  ],
+  "joints": [
+    {
+      "name": "_rootJoint",
+      "parent": null,
+      "children": [
+        "Hips_01"
+      ],
+      "chain": "center",
+      "group": "root",
+      "length_ratio": 0.541947,
+      "reference_position": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Hips_01",
+      "parent": "_rootJoint",
+      "children": [
+        "Spine_02",
+        "LeftUpLeg_063",
+        "RightUpLeg_068"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.052585,
+      "reference_position": [
+        -4e-05,
+        1.083891,
+        0.002199
+      ]
+    },
+    {
+      "name": "Spine_02",
+      "parent": "Hips_01",
+      "children": [
+        "Spine1_03"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.09132,
+      "reference_position": [
+        -4e-05,
+        1.187558,
+        0.01992
+      ]
+    },
+    {
+      "name": "Spine1_03",
+      "parent": "Spine_02",
+      "children": [
+        "Spine2_04"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.076971,
+      "reference_position": [
+        -4e-05,
+        1.370189,
+        0.018059
+      ]
+    },
+    {
+      "name": "Spine2_04",
+      "parent": "Spine1_03",
+      "children": [
+        "Neck_05",
+        "LeftShoulder_012",
+        "RightShoulder_038"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.081712,
+      "reference_position": [
+        -4e-05,
+        1.523444,
+        0.003539
+      ]
+    },
+    {
+      "name": "Neck_05",
+      "parent": "Spine2_04",
+      "children": [
+        "Neck1_06"
+      ],
+      "chain": "center",
+      "group": "head",
+      "length_ratio": 0.024932,
+      "reference_position": [
+        -4e-05,
+        1.679372,
+        -0.045386
+      ]
+    },
+    {
+      "name": "Neck1_06",
+      "parent": "Neck_05",
+      "children": [
+        "Neck2_07"
+      ],
+      "chain": "center",
+      "group": "head",
+      "length_ratio": 0.011565,
+      "reference_position": [
+        -4e-05,
+        1.728136,
+        -0.034971
+      ]
+    },
+    {
+      "name": "Neck2_07",
+      "parent": "Neck1_06",
+      "children": [
+        "Head_08"
+      ],
+      "chain": "center",
+      "group": "head",
+      "length_ratio": 0.011565,
+      "reference_position": [
+        -4e-05,
+        1.750758,
+        -0.030148
+      ]
+    },
+    {
+      "name": "Head_08",
+      "parent": "Neck2_07",
+      "children": [
+        "LeftEye_09",
+        "RightEye_010",
+        "HeadTop_End_011"
+      ],
+      "chain": "center",
+      "group": "head",
+      "length_ratio": 0.122186,
+      "reference_position": [
+        -4e-05,
+        1.77338,
+        -0.025325
+      ]
+    },
+    {
+      "name": "LeftEye_09",
+      "parent": "Head_08",
+      "children": [],
+      "chain": "left",
+      "group": "head",
+      "length_ratio": 0.0,
+      "reference_position": [
+        0.033732,
+        1.854974,
+        0.064065
+      ]
+    },
+    {
+      "name": "RightEye_010",
+      "parent": "Head_08",
+      "children": [],
+      "chain": "right",
+      "group": "head",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -0.033812,
+        1.854974,
+        0.064065
+      ]
+    },
+    {
+      "name": "HeadTop_End_011",
+      "parent": "Head_08",
+      "children": [],
+      "chain": "center",
+      "group": "head",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -4e-05,
+        2.017751,
+        -0.025325
+      ]
+    },
+    {
+      "name": "LeftShoulder_012",
+      "parent": "Spine2_04",
+      "children": [
+        "LeftArm_013"
+      ],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.070218,
+      "reference_position": [
+        0.068996,
+        1.637906,
+        -0.039082
+      ]
+    },
+    {
+      "name": "LeftArm_013",
+      "parent": "LeftShoulder_012",
+      "children": [
+        "LeftForeArm_014"
+      ],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.155546,
+      "reference_position": [
+        0.207415,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "LeftForeArm_014",
+      "parent": "LeftArm_013",
+      "children": [
+        "LeftForeArm1_015",
+        "LeftForeArm2_016",
+        "LeftHand_017"
+      ],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.052199,
+      "reference_position": [
+        0.518508,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "LeftForeArm1_015",
+      "parent": "LeftForeArm_014",
+      "children": [],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.0,
+      "reference_position": [
+        0.622905,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "LeftForeArm2_016",
+      "parent": "LeftForeArm_014",
+      "children": [],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.0,
+      "reference_position": [
+        0.727303,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "LeftHand_017",
+      "parent": "LeftForeArm_014",
+      "children": [
+        "LeftHandThumb1_018",
+        "LeftHandIndex1_022",
+        "LeftHandMiddle1_026",
+        "LeftHandRing1_030",
+        "LeftHandPinky1_034"
+      ],
+      "chain": "left",
+      "group": "hand",
+      "length_ratio": 0.020667,
+      "reference_position": [
+        0.8317,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "LeftHandThumb1_018",
+      "parent": "LeftHand_017",
+      "children": [
+        "LeftHandThumb2_019"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.02536,
+      "reference_position": [
+        0.858902,
+        1.60972,
+        -0.032353
+      ]
+    },
+    {
+      "name": "LeftHandThumb2_019",
+      "parent": "LeftHandThumb1_018",
+      "children": [
+        "LeftHandThumb3_020"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.029094,
+      "reference_position": [
+        0.89819,
+        1.587038,
+        -0.009671
+      ]
+    },
+    {
+      "name": "LeftHandThumb3_020",
+      "parent": "LeftHandThumb2_019",
+      "children": [
+        "LeftHandThumb4_021"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.0152,
+      "reference_position": [
+        0.943262,
+        1.561015,
+        0.016352
+      ]
+    },
+    {
+      "name": "LeftHandThumb4_021",
+      "parent": "LeftHandThumb3_020",
+      "children": [],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        0.96681,
+        1.54742,
+        0.029947
+      ]
+    },
+    {
+      "name": "LeftHandIndex1_022",
+      "parent": "LeftHand_017",
+      "children": [
+        "LeftHandIndex2_023"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.031176,
+      "reference_position": [
+        0.949844,
+        1.622801,
+        -0.033786
+      ]
+    },
+    {
+      "name": "LeftHandIndex2_023",
+      "parent": "LeftHandIndex1_022",
+      "children": [
+        "LeftHandIndex3_024"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.019051,
+      "reference_position": [
+        1.012197,
+        1.622801,
+        -0.033786
+      ]
+    },
+    {
+      "name": "LeftHandIndex3_024",
+      "parent": "LeftHandIndex2_023",
+      "children": [
+        "LeftHandIndex4_025"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.013114,
+      "reference_position": [
+        1.050299,
+        1.622801,
+        -0.033786
+      ]
+    },
+    {
+      "name": "LeftHandIndex4_025",
+      "parent": "LeftHandIndex3_024",
+      "children": [],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        1.076528,
+        1.622801,
+        -0.033786
+      ]
+    },
+    {
+      "name": "LeftHandMiddle1_026",
+      "parent": "LeftHand_017",
+      "children": [
+        "LeftHandMiddle2_027"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.03254,
+      "reference_position": [
+        0.949575,
+        1.6254,
+        -0.059234
+      ]
+    },
+    {
+      "name": "LeftHandMiddle2_027",
+      "parent": "LeftHandMiddle1_026",
+      "children": [
+        "LeftHandMiddle3_028"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.020861,
+      "reference_position": [
+        1.014655,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "LeftHandMiddle3_028",
+      "parent": "LeftHandMiddle2_027",
+      "children": [
+        "LeftHandMiddle4_029"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.015461,
+      "reference_position": [
+        1.056377,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "LeftHandMiddle4_029",
+      "parent": "LeftHandMiddle3_028",
+      "children": [],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        1.087299,
+        1.6254,
+        -0.059234
+      ]
+    },
+    {
+      "name": "LeftHandRing1_030",
+      "parent": "LeftHand_017",
+      "children": [
+        "LeftHandRing2_031"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.030592,
+      "reference_position": [
+        0.946765,
+        1.624883,
+        -0.085236
+      ]
+    },
+    {
+      "name": "LeftHandRing2_031",
+      "parent": "LeftHandRing1_030",
+      "children": [
+        "LeftHandRing3_032"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.020861,
+      "reference_position": [
+        1.007948,
+        1.624883,
+        -0.085228
+      ]
+    },
+    {
+      "name": "LeftHandRing3_032",
+      "parent": "LeftHandRing2_031",
+      "children": [
+        "LeftHandRing4_033"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.012813,
+      "reference_position": [
+        1.04967,
+        1.624883,
+        -0.085236
+      ]
+    },
+    {
+      "name": "LeftHandRing4_033",
+      "parent": "LeftHandRing3_032",
+      "children": [],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        1.075296,
+        1.624883,
+        -0.085237
+      ]
+    },
+    {
+      "name": "LeftHandPinky1_034",
+      "parent": "LeftHand_017",
+      "children": [
+        "LeftHandPinky2_035"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.020653,
+      "reference_position": [
+        0.942041,
+        1.623044,
+        -0.10888
+      ]
+    },
+    {
+      "name": "LeftHandPinky2_035",
+      "parent": "LeftHandPinky1_034",
+      "children": [
+        "LeftHandPinky3_036"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.015794,
+      "reference_position": [
+        0.983348,
+        1.623044,
+        -0.10888
+      ]
+    },
+    {
+      "name": "LeftHandPinky3_036",
+      "parent": "LeftHandPinky2_035",
+      "children": [
+        "LeftHandPinky4_037"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.009323,
+      "reference_position": [
+        1.014936,
+        1.623044,
+        -0.10888
+      ]
+    },
+    {
+      "name": "LeftHandPinky4_037",
+      "parent": "LeftHandPinky3_036",
+      "children": [],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        1.033582,
+        1.623044,
+        -0.10888
+      ]
+    },
+    {
+      "name": "RightShoulder_038",
+      "parent": "Spine2_04",
+      "children": [
+        "RightArm_039"
+      ],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.07024,
+      "reference_position": [
+        -0.069032,
+        1.637906,
+        -0.039082
+      ]
+    },
+    {
+      "name": "RightArm_039",
+      "parent": "RightShoulder_038",
+      "children": [
+        "RightForeArm_040"
+      ],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.155547,
+      "reference_position": [
+        -0.207495,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "RightForeArm_040",
+      "parent": "RightArm_039",
+      "children": [
+        "RightForeArm1_041",
+        "RightForeArm2_042",
+        "RightHand_043"
+      ],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.052198,
+      "reference_position": [
+        -0.518588,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "RightForeArm1_041",
+      "parent": "RightForeArm_040",
+      "children": [],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -0.622985,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "RightForeArm2_042",
+      "parent": "RightForeArm_040",
+      "children": [],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -0.727383,
+        1.6254,
+        -0.059234
+      ]
+    },
+    {
+      "name": "RightHand_043",
+      "parent": "RightForeArm_040",
+      "children": [
+        "RightHandThumb1_044",
+        "RightHandIndex1_048",
+        "RightHandMiddle1_052",
+        "RightHandRing1_055",
+        "RightHandPinky1_059"
+      ],
+      "chain": "right",
+      "group": "hand",
+      "length_ratio": 0.020669,
+      "reference_position": [
+        -0.83178,
+        1.6254,
+        -0.059234
+      ]
+    },
+    {
+      "name": "RightHandThumb1_044",
+      "parent": "RightHand_043",
+      "children": [
+        "RightHandThumb2_045"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.025521,
+      "reference_position": [
+        -0.860662,
+        1.61141,
+        -0.033177
+      ]
+    },
+    {
+      "name": "RightHandThumb2_045",
+      "parent": "RightHandThumb1_044",
+      "children": [
+        "RightHandThumb3_046"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.028614,
+      "reference_position": [
+        -0.900199,
+        1.588584,
+        -0.01035
+      ]
+    },
+    {
+      "name": "RightHandThumb3_046",
+      "parent": "RightHandThumb2_045",
+      "children": [
+        "RightHandThumb4_047"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.014907,
+      "reference_position": [
+        -0.944528,
+        1.562991,
+        0.015243
+      ]
+    },
+    {
+      "name": "RightHandThumb4_047",
+      "parent": "RightHandThumb3_046",
+      "children": [],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -0.967624,
+        1.54966,
+        0.028576
+      ]
+    },
+    {
+      "name": "RightHandIndex1_048",
+      "parent": "RightHand_043",
+      "children": [
+        "RightHandIndex2_049"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.030207,
+      "reference_position": [
+        -0.950628,
+        1.62343,
+        -0.033533
+      ]
+    },
+    {
+      "name": "RightHandIndex2_049",
+      "parent": "RightHandIndex1_048",
+      "children": [
+        "RightHandIndex3_050"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.01902,
+      "reference_position": [
+        -1.011042,
+        1.62343,
+        -0.033533
+      ]
+    },
+    {
+      "name": "RightHandIndex3_050",
+      "parent": "RightHandIndex2_049",
+      "children": [
+        "RightHandIndex4_051"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.013279,
+      "reference_position": [
+        -1.049082,
+        1.62343,
+        -0.033533
+      ]
+    },
+    {
+      "name": "RightHandIndex4_051",
+      "parent": "RightHandIndex3_050",
+      "children": [],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -1.075639,
+        1.623433,
+        -0.033533
+      ]
+    },
+    {
+      "name": "RightHandMiddle1_052",
+      "parent": "RightHand_043",
+      "children": [
+        "RightHandMiddle2_00"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.031556,
+      "reference_position": [
+        -0.952896,
+        1.6254,
+        -0.059234
+      ]
+    },
+    {
+      "name": "RightHandMiddle2_00",
+      "parent": "RightHandMiddle1_052",
+      "children": [
+        "RightHandMiddle3_053"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.020991,
+      "reference_position": [
+        -1.016007,
+        1.6254,
+        -0.059234
+      ]
+    },
+    {
+      "name": "RightHandMiddle3_053",
+      "parent": "RightHandMiddle2_00",
+      "children": [
+        "RightHandMiddle4_054"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.015121,
+      "reference_position": [
+        -1.05799,
+        1.6254,
+        -0.059234
+      ]
+    },
+    {
+      "name": "RightHandMiddle4_054",
+      "parent": "RightHandMiddle3_053",
+      "children": [],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -1.088232,
+        1.625404,
+        -0.059234
+      ]
+    },
+    {
+      "name": "RightHandRing1_055",
+      "parent": "RightHand_043",
+      "children": [
+        "RightHandRing2_056"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.030345,
+      "reference_position": [
+        -0.948544,
+        1.626582,
+        -0.085638
+      ]
+    },
+    {
+      "name": "RightHandRing2_056",
+      "parent": "RightHandRing1_055",
+      "children": [
+        "RightHandRing3_057"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.019054,
+      "reference_position": [
+        -1.009234,
+        1.626582,
+        -0.085638
+      ]
+    },
+    {
+      "name": "RightHandRing3_057",
+      "parent": "RightHandRing2_056",
+      "children": [
+        "RightHandRing4_058"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.013221,
+      "reference_position": [
+        -1.047342,
+        1.626582,
+        -0.085638
+      ]
+    },
+    {
+      "name": "RightHandRing4_058",
+      "parent": "RightHandRing3_057",
+      "children": [],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -1.073783,
+        1.626585,
+        -0.085638
+      ]
+    },
+    {
+      "name": "RightHandPinky1_059",
+      "parent": "RightHand_043",
+      "children": [
+        "RightHandPinky2_060"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.020522,
+      "reference_position": [
+        -0.941793,
+        1.623008,
+        -0.108429
+      ]
+    },
+    {
+      "name": "RightHandPinky2_060",
+      "parent": "RightHandPinky1_059",
+      "children": [
+        "RightHandPinky3_061"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.015629,
+      "reference_position": [
+        -0.982836,
+        1.623008,
+        -0.108429
+      ]
+    },
+    {
+      "name": "RightHandPinky3_061",
+      "parent": "RightHandPinky2_060",
+      "children": [
+        "RightHandPinky4_062"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.009057,
+      "reference_position": [
+        -1.014095,
+        1.623008,
+        -0.108429
+      ]
+    },
+    {
+      "name": "RightHandPinky4_062",
+      "parent": "RightHandPinky3_061",
+      "children": [],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -1.032209,
+        1.62301,
+        -0.108429
+      ]
+    },
+    {
+      "name": "LeftUpLeg_063",
+      "parent": "Hips_01",
+      "children": [
+        "LeftLeg_064"
+      ],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.234642,
+      "reference_position": [
+        0.108206,
+        1.047112,
+        0.002199
+      ]
+    },
+    {
+      "name": "LeftLeg_064",
+      "parent": "LeftUpLeg_063",
+      "children": [
+        "LeftFoot_065"
+      ],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.220223,
+      "reference_position": [
+        0.108133,
+        0.577869,
+        -0.004024
+      ]
+    },
+    {
+      "name": "LeftFoot_065",
+      "parent": "LeftLeg_064",
+      "children": [
+        "LeftToeBase_066"
+      ],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.082782,
+      "reference_position": [
+        0.108206,
+        0.13801,
+        -0.026742
+      ]
+    },
+    {
+      "name": "LeftToeBase_066",
+      "parent": "LeftFoot_065",
+      "children": [
+        "LeftToe_End_067"
+      ],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.037445,
+      "reference_position": [
+        0.106146,
+        0.001091,
+        0.066318
+      ]
+    },
+    {
+      "name": "LeftToe_End_067",
+      "parent": "LeftToeBase_066",
+      "children": [],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.0,
+      "reference_position": [
+        0.105082,
+        -0.000221,
+        0.141188
+      ]
+    },
+    {
+      "name": "RightUpLeg_068",
+      "parent": "Hips_01",
+      "children": [
+        "RightLeg_069"
+      ],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.234642,
+      "reference_position": [
+        -0.108286,
+        1.047112,
+        0.002199
+      ]
+    },
+    {
+      "name": "RightLeg_069",
+      "parent": "RightUpLeg_068",
+      "children": [
+        "RightFoot_070"
+      ],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.220223,
+      "reference_position": [
+        -0.108359,
+        0.577869,
+        -0.004047
+      ]
+    },
+    {
+      "name": "RightFoot_070",
+      "parent": "RightLeg_069",
+      "children": [
+        "RightToeBase_071"
+      ],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.082782,
+      "reference_position": [
+        -0.108286,
+        0.138009,
+        -0.026743
+      ]
+    },
+    {
+      "name": "RightToeBase_071",
+      "parent": "RightFoot_070",
+      "children": [
+        "RightToe_End_072"
+      ],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.037515,
+      "reference_position": [
+        -0.110346,
+        0.00109,
+        0.066318
+      ]
+    },
+    {
+      "name": "RightToe_End_072",
+      "parent": "RightToeBase_071",
+      "children": [],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -0.109282,
+        -0.000223,
+        0.141328
+      ]
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "name": "chrono_22",
+  "description": "Chrono swordsman skeleton (22 joints, non-Mixamo hierarchy; neutral prior = Mixamo_65 proportional T-pose)",
+  "root": "Hips",
+  "joint_count": 22,
+  "symmetry_pairs": [
+    [
+      "LeftShoulder",
+      "RightShoulder"
+    ],
+    [
+      "LeftArm",
+      "RightArm"
+    ],
+    [
+      "LeftForeArm",
+      "RightForeArm"
+    ],
+    [
+      "LeftHand",
+      "RightHand"
+    ],
+    [
+      "LeftUpLeg",
+      "RightUpLeg"
+    ],
+    [
+      "LeftLeg",
+      "RightLeg"
+    ],
+    [
+      "LeftFoot",
+      "RightFoot"
+    ],
+    [
+      "LeftToeBase",
+      "RightToeBase"
+    ]
+  ],
+  "joints": [
+    {
+      "name": "Hips",
+      "parent": null,
+      "children": [
+        "Spine",
+        "LeftUpLeg",
+        "RightUpLeg"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.052585,
+      "reference_position": [
+        -4e-05,
+        1.083891,
+        0.002199
+      ]
+    },
+    {
+      "name": "LeftToeBase",
+      "parent": "LeftFoot",
+      "children": [],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.0,
+      "reference_position": [
+        0.106146,
+        0.001091,
+        0.066318
+      ]
+    },
+    {
+      "name": "LeftFoot",
+      "parent": "LeftLeg",
+      "children": [
+        "LeftToeBase"
+      ],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.082782,
+      "reference_position": [
+        0.108206,
+        0.13801,
+        -0.026742
+      ]
+    },
+    {
+      "name": "LeftLeg",
+      "parent": "LeftUpLeg",
+      "children": [
+        "LeftFoot"
+      ],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.220223,
+      "reference_position": [
+        0.108133,
+        0.577869,
+        -0.004024
+      ]
+    },
+    {
+      "name": "LeftUpLeg",
+      "parent": "Hips",
+      "children": [
+        "LeftLeg"
+      ],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.234642,
+      "reference_position": [
+        0.108206,
+        1.047112,
+        0.002199
+      ]
+    },
+    {
+      "name": "RightToeBase",
+      "parent": "RightFoot",
+      "children": [],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -0.110346,
+        0.00109,
+        0.066318
+      ]
+    },
+    {
+      "name": "RightFoot",
+      "parent": "RightLeg",
+      "children": [
+        "RightToeBase"
+      ],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.082782,
+      "reference_position": [
+        -0.108286,
+        0.138009,
+        -0.026743
+      ]
+    },
+    {
+      "name": "RightLeg",
+      "parent": "RightUpLeg",
+      "children": [
+        "RightFoot"
+      ],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.220223,
+      "reference_position": [
+        -0.108359,
+        0.577869,
+        -0.004047
+      ]
+    },
+    {
+      "name": "RightUpLeg",
+      "parent": "Hips",
+      "children": [
+        "RightLeg"
+      ],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.234642,
+      "reference_position": [
+        -0.108286,
+        1.047112,
+        0.002199
+      ]
+    },
+    {
+      "name": "LeftHand",
+      "parent": "LeftForeArm",
+      "children": [],
+      "chain": "left",
+      "group": "hand",
+      "length_ratio": 0.0,
+      "reference_position": [
+        0.8317,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "LeftForeArm",
+      "parent": "LeftArm",
+      "children": [
+        "LeftHand"
+      ],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.156596,
+      "reference_position": [
+        0.518508,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "LeftArm",
+      "parent": "LeftShoulder",
+      "children": [
+        "LeftForeArm"
+      ],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.155546,
+      "reference_position": [
+        0.207415,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "LeftShoulder",
+      "parent": "Spine2",
+      "children": [
+        "LeftArm"
+      ],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.070218,
+      "reference_position": [
+        0.068996,
+        1.637906,
+        -0.039082
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Neck",
+      "children": [],
+      "chain": "center",
+      "group": "head",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -4e-05,
+        1.77338,
+        -0.025325
+      ]
+    },
+    {
+      "name": "Neck",
+      "parent": "Spine2",
+      "children": [
+        "Head"
+      ],
+      "chain": "center",
+      "group": "head",
+      "length_ratio": 0.048062,
+      "reference_position": [
+        -4e-05,
+        1.679372,
+        -0.045386
+      ]
+    },
+    {
+      "name": "RightHand",
+      "parent": "RightForeArm",
+      "children": [],
+      "chain": "right",
+      "group": "hand",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -0.83178,
+        1.6254,
+        -0.059234
+      ]
+    },
+    {
+      "name": "RightForeArm",
+      "parent": "RightArm",
+      "children": [
+        "RightHand"
+      ],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.156596,
+      "reference_position": [
+        -0.518588,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "RightArm",
+      "parent": "RightShoulder",
+      "children": [
+        "RightForeArm"
+      ],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.155547,
+      "reference_position": [
+        -0.207495,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "RightShoulder",
+      "parent": "Spine2",
+      "children": [
+        "RightArm"
+      ],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.07024,
+      "reference_position": [
+        -0.069032,
+        1.637906,
+        -0.039082
+      ]
+    },
+    {
+      "name": "Spine2",
+      "parent": "Spine1",
+      "children": [
+        "Neck",
+        "LeftShoulder",
+        "RightShoulder"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.081712,
+      "reference_position": [
+        -4e-05,
+        1.523444,
+        0.003539
+      ]
+    },
+    {
+      "name": "Spine1",
+      "parent": "Spine",
+      "children": [
+        "Spine2"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.076971,
+      "reference_position": [
+        -4e-05,
+        1.370189,
+        0.018059
+      ]
+    },
+    {
+      "name": "Spine",
+      "parent": "Hips",
+      "children": [
+        "Spine1"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.09132,
+      "reference_position": [
+        -4e-05,
+        1.187558,
+        0.01992
+      ]
+    }
+  ]
+}

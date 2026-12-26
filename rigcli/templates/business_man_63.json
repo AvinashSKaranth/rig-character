@@ -1,0 +1,1045 @@
+{
+  "name": "business_man_63",
+  "description": "Business man body+fingers subset (63 joints from the 213-joint AdvancedSkeleton-style rig; same truth names; neutral prior = Mixamo_65 proportions)",
+  "root": "_rootJoint",
+  "joint_count": 63,
+  "symmetry_pairs": [
+    [
+      "clavicle_L_010",
+      "clavicle_R_01"
+    ],
+    [
+      "shoulder01_L_011",
+      "shoulder01_R_035"
+    ],
+    [
+      "upperarm01_L_012",
+      "upperarm01_R_036"
+    ],
+    [
+      "upperarm02_L_013",
+      "upperarm02_R_037"
+    ],
+    [
+      "lowerarm01_L_014",
+      "lowerarm01_R_038"
+    ],
+    [
+      "lowerarm02_L_015",
+      "lowerarm02_R_039"
+    ],
+    [
+      "wrist_L_016",
+      "wrist_R_040"
+    ],
+    [
+      "upperleg01_L_0124",
+      "upperleg01_R_0144"
+    ],
+    [
+      "lowerleg01_L_0126",
+      "lowerleg01_R_0146"
+    ],
+    [
+      "foot_L_0128",
+      "foot_R_0148"
+    ],
+    [
+      "toe2-1_L_0131",
+      "toe2-1_R_0151"
+    ],
+    [
+      "finger1-1_L_017",
+      "finger1-1_R_041"
+    ],
+    [
+      "finger1-2_L_018",
+      "finger1-2_R_042"
+    ],
+    [
+      "finger1-3_L_019",
+      "finger1-3_R_043"
+    ],
+    [
+      "finger2-1_L_021",
+      "finger2-1_R_045"
+    ],
+    [
+      "finger2-2_L_022",
+      "finger2-2_R_046"
+    ],
+    [
+      "finger2-3_L_023",
+      "finger2-3_R_047"
+    ],
+    [
+      "finger3-1_L_025",
+      "finger3-1_R_049"
+    ],
+    [
+      "finger3-2_L_026",
+      "finger3-2_R_050"
+    ],
+    [
+      "finger3-3_L_027",
+      "finger3-3_R_051"
+    ],
+    [
+      "finger4-1_L_029",
+      "finger4-1_R_053"
+    ],
+    [
+      "finger4-2_L_030",
+      "finger4-2_R_054"
+    ],
+    [
+      "finger4-3_L_031",
+      "finger4-3_R_055"
+    ],
+    [
+      "finger5-1_L_033",
+      "finger5-1_R_057"
+    ],
+    [
+      "finger5-2_L_034",
+      "finger5-2_R_058"
+    ],
+    [
+      "finger5-3_L_00",
+      "finger5-3_R_059"
+    ]
+  ],
+  "joints": [
+    {
+      "name": "_rootJoint",
+      "parent": null,
+      "children": [
+        "root_02"
+      ],
+      "chain": "center",
+      "group": "root",
+      "length_ratio": 0.523693,
+      "reference_position": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "root_02",
+      "parent": "_rootJoint",
+      "children": [
+        "spine05_03",
+        "upperleg01_L_0124",
+        "upperleg01_R_0144"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.046858,
+      "reference_position": [
+        -4e-05,
+        1.083891,
+        0.002199
+      ]
+    },
+    {
+      "name": "spine05_03",
+      "parent": "root_02",
+      "children": [
+        "spine04_04"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.053247,
+      "reference_position": [
+        -4e-05,
+        1.187558,
+        0.01992
+      ]
+    },
+    {
+      "name": "spine04_04",
+      "parent": "spine05_03",
+      "children": [
+        "spine03_05"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.040873,
+      "reference_position": [
+        -4e-05,
+        1.271529,
+        0.015825
+      ]
+    },
+    {
+      "name": "spine03_05",
+      "parent": "spine04_04",
+      "children": [
+        "spine02_06"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.045065,
+      "reference_position": [
+        -4e-05,
+        1.355501,
+        0.01173
+      ]
+    },
+    {
+      "name": "spine02_06",
+      "parent": "spine03_05",
+      "children": [
+        "spine01_09"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.086545,
+      "reference_position": [
+        -4e-05,
+        1.439472,
+        0.007634
+      ]
+    },
+    {
+      "name": "spine01_09",
+      "parent": "spine02_06",
+      "children": [
+        "neck01_060",
+        "clavicle_L_010",
+        "clavicle_R_01"
+      ],
+      "chain": "center",
+      "group": "torso",
+      "length_ratio": 0.106002,
+      "reference_position": [
+        -4e-05,
+        1.523444,
+        0.003539
+      ]
+    },
+    {
+      "name": "neck01_060",
+      "parent": "spine01_09",
+      "children": [
+        "neck02_061"
+      ],
+      "chain": "center",
+      "group": "head",
+      "length_ratio": 0.019981,
+      "reference_position": [
+        -4e-05,
+        1.679372,
+        -0.045386
+      ]
+    },
+    {
+      "name": "neck02_061",
+      "parent": "neck01_060",
+      "children": [
+        "neck03_062"
+      ],
+      "chain": "center",
+      "group": "head",
+      "length_ratio": 0.023032,
+      "reference_position": [
+        -4e-05,
+        1.710708,
+        -0.038699
+      ]
+    },
+    {
+      "name": "neck03_062",
+      "parent": "neck02_061",
+      "children": [
+        "head_063"
+      ],
+      "chain": "center",
+      "group": "head",
+      "length_ratio": 0.022207,
+      "reference_position": [
+        -4e-05,
+        1.742044,
+        -0.032012
+      ]
+    },
+    {
+      "name": "head_063",
+      "parent": "neck03_062",
+      "children": [],
+      "chain": "center",
+      "group": "head",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -4e-05,
+        1.77338,
+        -0.025325
+      ]
+    },
+    {
+      "name": "clavicle_L_010",
+      "parent": "spine01_09",
+      "children": [
+        "shoulder01_L_011"
+      ],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.046763,
+      "reference_position": [
+        0.068996,
+        1.637906,
+        -0.039082
+      ]
+    },
+    {
+      "name": "clavicle_R_01",
+      "parent": "spine01_09",
+      "children": [
+        "shoulder01_R_035"
+      ],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.046763,
+      "reference_position": [
+        -0.069032,
+        1.637906,
+        -0.039082
+      ]
+    },
+    {
+      "name": "shoulder01_L_011",
+      "parent": "clavicle_L_010",
+      "children": [
+        "upperarm01_L_012"
+      ],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.048547,
+      "reference_position": [
+        0.207415,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "shoulder01_R_035",
+      "parent": "clavicle_R_01",
+      "children": [
+        "upperarm01_R_036"
+      ],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.048547,
+      "reference_position": [
+        -0.207495,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "upperarm01_L_012",
+      "parent": "shoulder01_L_011",
+      "children": [
+        "upperarm02_L_013"
+      ],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.043048,
+      "reference_position": [
+        0.254079,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "upperarm01_R_036",
+      "parent": "shoulder01_R_035",
+      "children": [
+        "upperarm02_R_037"
+      ],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.043048,
+      "reference_position": [
+        -0.254159,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "upperarm02_L_013",
+      "parent": "upperarm01_L_012",
+      "children": [
+        "lowerarm01_L_014"
+      ],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.102356,
+      "reference_position": [
+        0.316298,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "upperarm02_R_037",
+      "parent": "upperarm01_R_036",
+      "children": [
+        "lowerarm01_R_038"
+      ],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.102356,
+      "reference_position": [
+        -0.316378,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "lowerarm01_L_014",
+      "parent": "upperarm02_L_013",
+      "children": [
+        "lowerarm02_L_015"
+      ],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.071613,
+      "reference_position": [
+        0.409625,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "lowerarm01_R_038",
+      "parent": "upperarm02_R_037",
+      "children": [
+        "lowerarm02_R_039"
+      ],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.071613,
+      "reference_position": [
+        -0.409705,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "lowerarm02_L_015",
+      "parent": "lowerarm01_L_014",
+      "children": [
+        "wrist_L_016"
+      ],
+      "chain": "left",
+      "group": "arm",
+      "length_ratio": 0.071612,
+      "reference_position": [
+        0.471844,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "lowerarm02_R_039",
+      "parent": "lowerarm01_R_038",
+      "children": [
+        "wrist_R_040"
+      ],
+      "chain": "right",
+      "group": "arm",
+      "length_ratio": 0.071612,
+      "reference_position": [
+        -0.471924,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "wrist_L_016",
+      "parent": "lowerarm02_L_015",
+      "children": [
+        "finger1-1_L_017",
+        "finger2-1_L_021",
+        "finger3-1_L_025",
+        "finger4-1_L_029",
+        "finger5-1_L_033"
+      ],
+      "chain": "left",
+      "group": "hand",
+      "length_ratio": 0.026734,
+      "reference_position": [
+        0.518508,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "wrist_R_040",
+      "parent": "lowerarm02_R_039",
+      "children": [
+        "finger1-1_R_041",
+        "finger2-1_R_045",
+        "finger3-1_R_049",
+        "finger4-1_R_053",
+        "finger5-1_R_057"
+      ],
+      "chain": "right",
+      "group": "hand",
+      "length_ratio": 0.026734,
+      "reference_position": [
+        -0.518588,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "upperleg01_L_0124",
+      "parent": "root_02",
+      "children": [
+        "lowerleg01_L_0126"
+      ],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.236746,
+      "reference_position": [
+        0.108206,
+        1.047112,
+        0.002199
+      ]
+    },
+    {
+      "name": "upperleg01_R_0144",
+      "parent": "root_02",
+      "children": [
+        "lowerleg01_R_0146"
+      ],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.236746,
+      "reference_position": [
+        -0.108286,
+        1.047112,
+        0.002199
+      ]
+    },
+    {
+      "name": "lowerleg01_L_0126",
+      "parent": "upperleg01_L_0124",
+      "children": [
+        "foot_L_0128"
+      ],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.244645,
+      "reference_position": [
+        0.108133,
+        0.577869,
+        -0.004024
+      ]
+    },
+    {
+      "name": "lowerleg01_R_0146",
+      "parent": "upperleg01_R_0144",
+      "children": [
+        "foot_R_0148"
+      ],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.244645,
+      "reference_position": [
+        -0.108359,
+        0.577869,
+        -0.004047
+      ]
+    },
+    {
+      "name": "foot_L_0128",
+      "parent": "lowerleg01_L_0126",
+      "children": [
+        "toe2-1_L_0131"
+      ],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.084073,
+      "reference_position": [
+        0.108206,
+        0.13801,
+        -0.026742
+      ]
+    },
+    {
+      "name": "foot_R_0148",
+      "parent": "lowerleg01_R_0146",
+      "children": [
+        "toe2-1_R_0151"
+      ],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.084073,
+      "reference_position": [
+        -0.108286,
+        0.138009,
+        -0.026743
+      ]
+    },
+    {
+      "name": "toe2-1_L_0131",
+      "parent": "foot_L_0128",
+      "children": [],
+      "chain": "left",
+      "group": "leg",
+      "length_ratio": 0.0,
+      "reference_position": [
+        0.106146,
+        0.001091,
+        0.066318
+      ]
+    },
+    {
+      "name": "toe2-1_R_0151",
+      "parent": "foot_R_0148",
+      "children": [],
+      "chain": "right",
+      "group": "leg",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -0.110346,
+        0.00109,
+        0.066318
+      ]
+    },
+    {
+      "name": "finger1-1_L_017",
+      "parent": "wrist_L_016",
+      "children": [
+        "finger1-2_L_018"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.018521,
+      "reference_position": [
+        0.858902,
+        1.60972,
+        -0.032353
+      ]
+    },
+    {
+      "name": "finger1-1_R_041",
+      "parent": "wrist_R_040",
+      "children": [
+        "finger1-2_R_042"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.018521,
+      "reference_position": [
+        -0.860662,
+        1.61141,
+        -0.033177
+      ]
+    },
+    {
+      "name": "finger1-2_L_018",
+      "parent": "finger1-1_L_017",
+      "children": [
+        "finger1-3_L_019"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.021697,
+      "reference_position": [
+        0.89819,
+        1.587038,
+        -0.009671
+      ]
+    },
+    {
+      "name": "finger1-2_R_042",
+      "parent": "finger1-1_R_041",
+      "children": [
+        "finger1-3_R_043"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.021697,
+      "reference_position": [
+        -0.900199,
+        1.588584,
+        -0.01035
+      ]
+    },
+    {
+      "name": "finger1-3_L_019",
+      "parent": "finger1-2_L_018",
+      "children": [],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        0.943262,
+        1.561015,
+        0.016352
+      ]
+    },
+    {
+      "name": "finger1-3_R_043",
+      "parent": "finger1-2_R_042",
+      "children": [],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -0.944528,
+        1.562991,
+        0.015243
+      ]
+    },
+    {
+      "name": "finger2-1_L_021",
+      "parent": "wrist_L_016",
+      "children": [
+        "finger2-2_L_022"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.015559,
+      "reference_position": [
+        0.949844,
+        1.622801,
+        -0.033786
+      ]
+    },
+    {
+      "name": "finger2-1_R_045",
+      "parent": "wrist_R_040",
+      "children": [
+        "finger2-2_R_046"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.015559,
+      "reference_position": [
+        -0.950628,
+        1.62343,
+        -0.033533
+      ]
+    },
+    {
+      "name": "finger2-2_L_022",
+      "parent": "finger2-1_L_021",
+      "children": [
+        "finger2-3_L_023"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.013858,
+      "reference_position": [
+        1.012197,
+        1.622801,
+        -0.033786
+      ]
+    },
+    {
+      "name": "finger2-2_R_046",
+      "parent": "finger2-1_R_045",
+      "children": [
+        "finger2-3_R_047"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.013858,
+      "reference_position": [
+        -1.011042,
+        1.62343,
+        -0.033533
+      ]
+    },
+    {
+      "name": "finger2-3_L_023",
+      "parent": "finger2-2_L_022",
+      "children": [],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        1.050299,
+        1.622801,
+        -0.033786
+      ]
+    },
+    {
+      "name": "finger2-3_R_047",
+      "parent": "finger2-2_R_046",
+      "children": [],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -1.049082,
+        1.62343,
+        -0.033533
+      ]
+    },
+    {
+      "name": "finger3-1_L_025",
+      "parent": "wrist_L_016",
+      "children": [
+        "finger3-2_L_026"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.020282,
+      "reference_position": [
+        0.949575,
+        1.6254,
+        -0.059234
+      ]
+    },
+    {
+      "name": "finger3-1_R_049",
+      "parent": "wrist_R_040",
+      "children": [
+        "finger3-2_R_050"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.020282,
+      "reference_position": [
+        -0.952896,
+        1.6254,
+        -0.059234
+      ]
+    },
+    {
+      "name": "finger3-2_L_026",
+      "parent": "finger3-1_L_025",
+      "children": [
+        "finger3-3_L_027"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.016592,
+      "reference_position": [
+        1.014655,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "finger3-2_R_050",
+      "parent": "finger3-1_R_049",
+      "children": [
+        "finger3-3_R_051"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.016592,
+      "reference_position": [
+        -1.016007,
+        1.6254,
+        -0.059234
+      ]
+    },
+    {
+      "name": "finger3-3_L_027",
+      "parent": "finger3-2_L_026",
+      "children": [],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        1.056377,
+        1.625401,
+        -0.059234
+      ]
+    },
+    {
+      "name": "finger3-3_R_051",
+      "parent": "finger3-2_R_050",
+      "children": [],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -1.05799,
+        1.6254,
+        -0.059234
+      ]
+    },
+    {
+      "name": "finger4-1_L_029",
+      "parent": "wrist_L_016",
+      "children": [
+        "finger4-2_L_030"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.017819,
+      "reference_position": [
+        0.946765,
+        1.624883,
+        -0.085236
+      ]
+    },
+    {
+      "name": "finger4-1_R_053",
+      "parent": "wrist_R_040",
+      "children": [
+        "finger4-2_R_054"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.017819,
+      "reference_position": [
+        -0.948544,
+        1.626582,
+        -0.085638
+      ]
+    },
+    {
+      "name": "finger4-2_L_030",
+      "parent": "finger4-1_L_029",
+      "children": [
+        "finger4-3_L_031"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.014845,
+      "reference_position": [
+        1.007948,
+        1.624883,
+        -0.085228
+      ]
+    },
+    {
+      "name": "finger4-2_R_054",
+      "parent": "finger4-1_R_053",
+      "children": [
+        "finger4-3_R_055"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.014846,
+      "reference_position": [
+        -1.009234,
+        1.626582,
+        -0.085638
+      ]
+    },
+    {
+      "name": "finger4-3_L_031",
+      "parent": "finger4-2_L_030",
+      "children": [],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        1.04967,
+        1.624883,
+        -0.085236
+      ]
+    },
+    {
+      "name": "finger4-3_R_055",
+      "parent": "finger4-2_R_054",
+      "children": [],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -1.047342,
+        1.626582,
+        -0.085638
+      ]
+    },
+    {
+      "name": "finger5-1_L_033",
+      "parent": "wrist_L_016",
+      "children": [
+        "finger5-2_L_034"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.01282,
+      "reference_position": [
+        0.942041,
+        1.623044,
+        -0.10888
+      ]
+    },
+    {
+      "name": "finger5-1_R_057",
+      "parent": "wrist_R_040",
+      "children": [
+        "finger5-2_R_058"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.012829,
+      "reference_position": [
+        -0.941793,
+        1.623008,
+        -0.108429
+      ]
+    },
+    {
+      "name": "finger5-2_L_034",
+      "parent": "finger5-1_L_033",
+      "children": [
+        "finger5-3_L_00"
+      ],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.009346,
+      "reference_position": [
+        0.983348,
+        1.623044,
+        -0.10888
+      ]
+    },
+    {
+      "name": "finger5-2_R_058",
+      "parent": "finger5-1_R_057",
+      "children": [
+        "finger5-3_R_059"
+      ],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.00934,
+      "reference_position": [
+        -0.982836,
+        1.623008,
+        -0.108429
+      ]
+    },
+    {
+      "name": "finger5-3_L_00",
+      "parent": "finger5-2_L_034",
+      "children": [],
+      "chain": "left",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        1.014936,
+        1.623044,
+        -0.10888
+      ]
+    },
+    {
+      "name": "finger5-3_R_059",
+      "parent": "finger5-2_R_058",
+      "children": [],
+      "chain": "right",
+      "group": "finger",
+      "length_ratio": 0.0,
+      "reference_position": [
+        -1.014095,
+        1.623008,
+        -0.108429
+      ]
+    }
+  ]
+}
