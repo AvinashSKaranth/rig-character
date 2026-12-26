@@ -6,6 +6,45 @@ from orthographic coordinate-grid renders and self-corrects with a 50% transpare
 
 **Zero runtime dependencies** — no Python, Node.js, GPU, display server, or GUI required.
 
+## Install
+
+Install the agent skill directly from GitHub with [`skills`](https://github.com/vercel-labs/skills):
+
+```bash
+# Install into the current project (auto-detects supported agents)
+npx skills add AvinashSKaranth/rig-character
+
+# Install globally for specific agents without prompts
+npx skills add AvinashSKaranth/rig-character --skill rig-character -g -a claude-code -y
+
+# Preview available skills without installing
+npx skills add AvinashSKaranth/rig-character --list
+```
+
+> **Note:** The skill bundles prebuilt `rig-character` binaries for Windows (`x86_64`) and Linux
+> (`x86_64`, static musl) inside `skill/bin/`. On macOS, build once with `cd rigcli && cargo build --release`
+> and copy the binary to `skill/bin/rig-character-macos-$(uname -m | sed s/arm64/aarch64/)`.
+
+## How to use
+
+### With an AI agent (skill)
+
+Once installed, ask your shell- and vision-enabled agent to rig an unrigged `.glb`:
+
+```text
+Use the rig-character skill to rig character/hero.glb and save the output to work/hero/hero_rigged.glb.
+```
+
+The agent follows `skill/SKILL.md`:
+1. Runs `rig-character selfcheck` and `inspect`, then selects the best skeleton template (`mixamo_65`, `mixamo_69`, `quadruped_33`, or a custom template JSON) based on body plan and hand shape.
+2. Renders orthographic coordinate-grid views (`front`, `top`, `side`) with `prepare` (adding `--yaw` if the model does not face `+Z`).
+3. Reads the numeric grid coordinates, writes `rig.json`, and runs `verify` for 50% transparency overlays + zoomed ROI passes (hands/fingers or paws/head).
+4. Iterates with patch overlays (`overlay --base rig.json --skeleton patch.json`) until joints align, then runs `finish`, `verify-rig`, `validate`, and an `animate` smoke test.
+
+### Direct CLI usage
+
+See [Quick start (no Python)](#quick-start-no-python) below.
+
 ## Layout
 
 | Path | Purpose |
